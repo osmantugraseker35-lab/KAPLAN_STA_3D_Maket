@@ -1,5 +1,7 @@
 # FNSS KAPLAN STA paletli silah taşıyıcı araç: 1:36 3D baskı maketi
 
+> **Baskı öncesi** · [Güncel parça ayarları ve 3MF dosyaları](BASKI.md). Aşağıdaki yön, destek veya kenarlık önerileri farklıysa güncel tabloyu kullanın.
+
 > Resmi olmayan bir hobi maketidir. FNSS, SSB, Türk Silahlı Kuvvetleri ya da başka bir kurumla bağlantısı yoktur.
 > Ölçüler ve ayrıntılar kamuya açık sayfa ve fotoğraflardan çıkarılmıştır.
 
