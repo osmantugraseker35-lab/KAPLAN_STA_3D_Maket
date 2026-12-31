@@ -71,7 +71,7 @@ def palet():
         ara += CrossSection.square([0.85, 1.5], True).rotate(a).translate(p.tolist())   # bakla arasi
         ar = np.radians(a)
         ic_n = np.array([-np.sin(ar), np.cos(ar)])
-        pim += daire(*(p + ic_n * 1.15).tolist(), 0.45, 12)                             # bakla pimi
+        pim += daire(*(p + ic_n * 0.95).tolist(), 0.45, 12)                             # bakla pimi
         q, b = yer((k + 0.5) * adim)
         oluk = CrossSection.square([1.6, 1.1], True).rotate(b).translate(q.tolist())    # pabuc ortasi
         pabuc.append(c_xz(oluk, ym - 2.0, ym + 2.0))
@@ -111,7 +111,10 @@ def palet():
     ag = c_xz(ic.offset(0.05), WIN, WIN + 4.0)
     dikme = union(c_xz(rect(x - 0.7, 0, x + 0.7, 30) ^ ic.offset(0.05), WIN, WOUT - 3.0)
                   for x in (29.0, 35.0, 53.0, 71.0, 89.0, 107.0, 124.0, 130.5))
-    arka = ag + dikme - teker - bant
+    # dikmeden once basilan gizli bag: dikme ortadan tutunur, kopru 10 mm altinda
+    bag = union(c_xz(rect(a, z - 0.6, b, z + 0.6), WOUT - 3.6, WOUT - 2.6) for a, b, z in
+                [(x - 1.4, x + 1.4, 11.4) for x in (53.0, 71.0, 89.0, 107.0)] + [(27.8, 29.7, 13.0), (34.3, 36.5, 11.4), (123.0, 124.7, 13.5), (129.9, 132.2, 14.0)])
+    arka = ag + dikme + bag - teker - bant
     aralik = union(c_xz(daire(x, TZ, TR + 0.55) - daire(x, TZ, TR), WOUT - 0.8, WOUT + 1) for x in TEKER)
     bant -= aralik
     teker -= bant
@@ -151,7 +154,7 @@ for s in (1, -1):
     alt_ek.append(hull(on_sac(s * 21.0, 18.0, -0.4, 0.0, rect(-4.5, -8.0, 4.5, 5.0)),
                        on_sac(s * 21.0, 18.0, 1.6, 1.8, rect(-3.0, -3.0, 3.0, 3.5))))
     for y2 in (s * 12.0,):
-        k = hull(on_sac(y2, 20.0, -0.4, 2.2, rect(-1.5, -1.2, 1.5, 1.8)), on_sac(y2, 20.0, -0.4, 0.0, rect(-1.5, -4.5, 1.5, -1.2)))
+        k = hull(on_sac(y2, 20.0, -0.4, 2.2, rect(-1.5, -1.2, 1.5, 1.8)), on_sac(y2, 20.0, -0.4, 0.0, rect(-1.5, -6.5, 1.5, -1.2)))   # alt yuzu yatik: baskida sarkmasin
         alt_ek.append(k - on_sac(y2, 20.0, -1.0, 3.0, daire(0, 0, 0.6, 16)))
 for y in np.arange(-6.0, 7.0, 4.0):
     for z in (14.0, 21.5):
@@ -345,7 +348,7 @@ for s in (1, -1):
     halka = cylx(0.0, XA + 0.1, yj, zj, 6.6, 48) - cylx(-1, 3.2, yj, zj, 5.2, 48)
     ayak = box(0.0, XA + 0.1, yj - 3.6, yj + 3.6, ZU, zj - 5.2)
     ust += (halka + ayak) ^ box(-1, 9, -50, 50, ZU, 60)
-    kanat = cylx(1.0, 3.3, yj, zj, 1.6, 20)
+    kanat = cylx(1.3, 3.3, yj, zj, 1.6, 20)          # gobek 2 mm'den az sarksin
     for k in range(3):
         kanat += box(2.0, 3.3, -0.7, 0.7, 0, 5.4).rotate([120 * k, 0, 0]).translate([0, yj, zj])
     ust += kanat
