@@ -61,7 +61,7 @@ Length, width and height are from the [Army Recognition fact sheet](https://army
 
 ## Printing
 
-0.4 mm nozzle, 0.12 mm layers, no supports. Gaps between track links, recesses behind the wheels (longest span about 15 mm) and socket ceilings print as bridges.
+0.4 mm nozzle, 0.12 mm layers, supports on only for `02_palet_sol`, `03_palet_sag`, off for all other parts ([BASKI.md](BASKI.md)). Gaps between track links, recesses behind the wheels (longest span about 15 mm) and socket ceilings print as bridges.
 Not tried in a slicer. The antenna and mirrors are thin; take care when removing.
 
 ## Assembly
@@ -155,7 +155,7 @@ Boy, en ve yükseklik [Army Recognition bilgi sayfasından](https://armyrecognit
 
 ## Baskı
 
-0,4 mm uç, 0,12 mm katman, destek yok. Palet bakla araları, tekerlerin arkasındaki oyuklar (en uzun açıklık yaklaşık 15 mm) ve yuva tavanları köprü olarak basılır.
+0,4 mm uç, 0,12 mm katman, destek yalnız `02_palet_sol`, `03_palet_sag` için açık, diğer parçalarda kapalı ([BASKI.md](BASKI.md)). Palet bakla araları, tekerlerin arkasındaki oyuklar (en uzun açıklık yaklaşık 15 mm) ve yuva tavanları köprü olarak basılır.
 Dilimleyicide denenmedi. Anten ve aynalar incedir, sökerken dikkat edin.
 
 ## Montaj
