@@ -106,6 +106,10 @@ Used for reference only.
 - [SavunmaSanayiST](https://www.savunmasanayist.com/wp-content/uploads/2020/07/KAPLAN.jpg)
 - [C4Defence infographic](https://www.c4defence.com/wp-content/uploads/2018/04/9d1e2bbf-675d-41d5-8a56-ca029d50103f-700x375.jpg)
 
+## Credits
+
+Made by [osmantugraseker35-lab](https://github.com/osmantugraseker35-lab) and [Slimoo-Official](https://github.com/Slimoo-Official).
+
 ## License
 
 Code is MIT (`LICENSE`), models and images are CC BY 4.0 (`LICENSE-MODELS`).
@@ -199,6 +203,10 @@ Yalnız bakmak için kullanıldı.
 - [Turkish Defence Agency (arkadan)](https://tdefenceagency.com/wp-content/uploads/2020/11/kaplan-sta-09-1024x684.jpg)
 - [SavunmaSanayiST](https://www.savunmasanayist.com/wp-content/uploads/2020/07/KAPLAN.jpg)
 - [C4Defence bilgi görseli](https://www.c4defence.com/wp-content/uploads/2018/04/9d1e2bbf-675d-41d5-8a56-ca029d50103f-700x375.jpg)
+
+## Emeği geçenler
+
+Yapanlar: [osmantugraseker35-lab](https://github.com/osmantugraseker35-lab) ve [Slimoo-Official](https://github.com/Slimoo-Official).
 
 ## Lisans
 
